@@ -1,0 +1,205 @@
+body {
+    margin: 0;
+}
+
+footer {
+    background-color: #0047AB;
+    color: white;
+}
+
+nav a {
+    color: white;
+}
+
+nav a:hover {
+    color: black;
+    font-weight: bold;
+}
+
+#Skills {
+    margin-top: 10%;
+
+}
+
+.skills-grid {
+    display: grid;
+    grid-template-columns: repeat(3, 1fr);
+    gap: 12px;
+    list-style: none;
+    padding: 0;
+    margin-bottom: 5%;
+    margin-top: 5%;
+}
+
+.skills-grid li {
+    background: #f5f5f5;
+    padding: 10px 14px;
+    border-radius: 8px;
+    text-align: center;
+    font-weight: 500;
+
+}
+
+.skills-grid li:hover {
+    background: #0047AB;
+    color: white;
+
+}
+
+
+a {
+    text-decoration: none;
+    color: black;
+}
+
+h3 {
+    text-align: center;
+
+}
+
+hr {
+    text-align: center;
+}
+
+#about {
+    text-align: center;
+    width: 100%;
+    margin: 2% auto;
+    line-height: 1.8;
+    word-spacing: 2px;
+    text-shadow: 1px 1px 20px #0047AB;
+    font-size: 1.5rem;
+    font-family: Copperplate;
+    margin-bottom: 10%;
+    width: 60%;
+    box-shadow: 2px 2px 2px 2px;
+    padding: 3%;
+
+}
+
+.defintion {
+    margin-top: 5%;
+    display: grid;
+    grid-template-columns: 30% 5% auto;
+}
+
+/* Vertical Line */
+.vl {
+    border-left: 6px solid #0047ab;
+    height: 100%;
+}
+
+
+.title {
+    margin-top: 10%;
+    margin-bottom: 5%;
+    text-align: center;
+
+}
+
+#Projects {
+    margin-top: 10%;
+    margin-bottom: 15%;
+}
+
+header nav {
+    margin-top: 3px;
+    background-color: #0047ab;
+    margin-left: 3%;
+    height: 6vh;
+    width: 95%;
+    display: flex;
+    flex-direction: row;
+    justify-content: space-evenly;
+    align-items: center;
+
+    flex-wrap: nowrap;
+    border-radius: 26px;
+}
+
+header nav a {
+    color: white;
+    font-family: Franklin Gothic Medium;
+    font-size: 20px;
+
+
+}
+
+
+
+#Contact {
+    height: max-content;
+}
+
+#Contact h3 {
+    margin-bottom: 1vh;
+    padding-top: 3vh;
+}
+
+.Info {
+    margin-left: 39% !important;
+
+}
+
+.Info p {
+    margin-right: 15%;
+    font-size: 30px;
+}
+
+.fa {
+    color: white;
+}
+
+.fa:hover {
+    color: black;
+}
+
+
+.Rights {
+    text-align: center !important;
+    padding-bottom: 2vh;
+}
+
+
+.text {
+    position: relative;
+    margin-top: 10%;
+    margin-bottom: 5%;
+    width: 50%;
+    margin-left: 25%;
+    padding: 2%;
+    border: 3px solid black;
+    border-radius: 100px;
+}
+
+.text:hover {
+    color: white;
+    background-color: black;
+}
+
+
+/* a link  */
+.Projects {
+    display: grid;
+    grid-template-columns: repeat(3, auto);
+    text-align: center;
+    margin-bottom: 10%;
+}
+
+
+img {
+    width: 50%;
+}
+
+.Projects div:hover {
+    background-color: whitesmoke;
+    border-radius: 8px;
+    padding-top: 30px;
+    color: black;
+    font-weight: bold;
+
+}
+
+.Projects div a img {
+    box-shadow: 5px 5px 10px gray;
+}
