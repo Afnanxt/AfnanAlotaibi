@@ -39,6 +39,7 @@ nav a:hover {
     font-weight: 500;
 
 }
+
 a {
     text-decoration: none;
     color: black;
@@ -93,6 +94,8 @@ hr {
 #Projects {
     margin-top: 10%;
     margin-bottom: 15%;
+    text-align: center;
+    display: inline-block;
     text-align: center;
 }
 
@@ -172,13 +175,9 @@ header nav a {
 }
 
 
-/* a link  */
-.Projects {
-    display: inline-block;
-    text-align: center;
-}
 
-.Projects div {
+
+#Projects div {
     margin-bottom: 5%;
 
 }
@@ -188,7 +187,7 @@ img {
     width: 50%;
 }
 
-.Projects div:hover {
+#Projects div:hover {
     border-radius: 8px;
     padding-top: 30px;
     color: black;
@@ -196,11 +195,11 @@ img {
 
 }
 
-.Projects div a img {
+#Projects div a img {
     box-shadow: 5px 5px 10px gray;
 }
 
-.Projects div a img:hover {
+#Projects div a img:hover {
     filter: drop-shadow(2px 4px 6px black);
     transition: filter 1s ease-in-out;
 }
@@ -214,6 +213,11 @@ img {
         display: inline-block;
     }
 
+    html,
+    body {
+        overflow-x: hidden;
+        max-width: 100%;
+    }
 
     /* Vertical Line */
     .vl {
@@ -250,13 +254,13 @@ img {
         display: inline-block;
     }
 
-    .Projects div {
+    #Projects div {
         position: relative;
         margin-bottom: 5%;
     }
 
 
-    .Projects div p {
+    #Projects div p {
         position: relative;
         white-space: nowrap;
         padding-right: 4%;
