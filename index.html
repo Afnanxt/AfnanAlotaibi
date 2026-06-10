@@ -6,6 +6,7 @@
   <link rel="stylesheet" href="style.css" />
   <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/4.7.0/css/font-awesome.min.css">
   <link href="https://fonts.googleapis.com/icon?family=Material+Icons" rel="stylesheet">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
   <title>My Website</title>
 
 </head>
@@ -18,14 +19,30 @@
       <a href="#Projects">Projects</a>
       <a href="#Contact">Contact</a>
     </nav>
+    <div class="mobile-header">
+      <!-- drop down kist -->
+      <div class="dropdown">
+        <button class="dropbtn" onclick="toggleMenu()">☰</button>
+
+        <div id="menu" class="dropdown-content">
+          <a href="#defintion" onclick="closeMenu()">About</a>
+          <a href="#Skills" onclick="closeMenu()">Skills</a>
+          <a href="#Projects" onclick="closeMenu()">Projects</a>
+          <a href="#Contact" onclick="closeMenu()">Contact</a>
+        </div>
+      </div>
+
+    </div>
+   
+   
   </header>
 
-  <div class="defintion">
+  <div id="defintion">
     <h1 class="title" data-aos="fade-right" data-aos-duration="1300">
       Who I am ?</h1>
 
     <div class="vl"></div>
-    <ul>
+    <ul class="def">
       <li class="one" data-aos="fade-right" data-aos-duration="600">I’m Afnan</li>
       <li class="tow" data-aos="fade-right" data-aos-duration="900">aFull Stack Developer <br>and a Computer Science
         graduate
@@ -51,47 +68,48 @@
 
 
   <section id="Skills">
-    <h3 style="text-align: center;">My Skills</h3>
+    <h1 style="text-align: center;">My Skills</h1>
     <hr>
     <ul class="skills-grid">
-      <li data-aos="fade-right" data-aos-duration="100">Html</li>
-      <li data-aos="fade-right" data-aos-duration="200">Css</li>
-      <li data-aos="fade-right" data-aos-duration="300">JavaScript</li>
-      <li data-aos="fade-right" data-aos-duration="400">Bootstrap & tailwind</li>
-      <li data-aos="fade-right" data-aos-duration="500">Angular</li>
-      <li data-aos="fade-right" data-aos-duration="600">REST APIs</li>
-      <li data-aos="fade-right" data-aos-duration="700">.Net MVC Core</li>
-      <li data-aos="fade-right" data-aos-duration="800"> database technologies</li>
-      <li data-aos="fade-right" data-aos-duration="900">problem-solving & Debugging</li>
-      <li data-aos="fade-right" data-aos-duration="1000">Git</li>
-      <li data-aos="fade-right" data-aos-duration="1100">Fluent in English </li>
-      <li data-aos="fade-right" data-aos-duration="1200">communication skills</li>
-      <li data-aos="fade-right" data-aos-duration="1300">Java</li>
-      <li data-aos="fade-right" data-aos-duration="1400">C#</li>
-      <li data-aos="fade-right" data-aos-duration="1500">Python</li>
+      <li data-aos="fade-right" data-aos-delay="100">Html</li>
+      <li data-aos="fade-right" data-aos-delay="200">Css</li>
+      <li data-aos="fade-right" data-aos-delay="300">JavaScript</li>
+      <li data-aos="fade-right" data-aos-delay="400">Bootstrap & tailwind</li>
+      <li data-aos="fade-right" data-aos-delay="500">Angular</li>
+      <li data-aos="fade-right" data-aos-delay="600">REST APIs</li>
+      <li data-aos="fade-right" data-aos-delay="700">.Net MVC Core</li>
+      <li data-aos="fade-right" data-aos-delay="800"> database technologies</li>
+      <li data-aos="fade-right" data-aos-delay="900">problem-solving & Debugging</li>
+      <li data-aos="fade-right" data-aos-delay="1000">Git</li>
+      <li data-aos="fade-right" data-aos-delay="1100">Fluent in English </li>
+      <li data-aos="fade-right" data-aos-delay="1200">communication skills</li>
+      <li data-aos="fade-right" data-aos-delay="1300">Java</li>
+      <li data-aos="fade-right" data-aos-delay="1400">C#</li>
+      <li data-aos="fade-right" data-aos-delay="1500">Python</li>
     </ul>
 
   </section>
 
 
-  <h3 style="text-align: center;">Projects</h3>
-  <hr style="margin-bottom: 3%;">
+  <h1 class="project-title"  style="text-align: center;">Projects</h1>
+  <hr class="project-line"  style="margin-bottom: 3%;">
 
   <div class="Projects">
 
 
-    <div>
+    <div id="projrct1" data-aos="fade-left" data-aos-duration="500">
       <a href="https://gto.com.sa"><img src="gto.png"></a>
       <p>GTO overseas Website</p>
 
     </div>
-    <div>
-      <a href="https://www.rcu.gov.sa/en"><img src="RCU.png"></a>
+   
+    <div id="projrct2" data-aos="fade-right" data-aos-duration="1000">
       <p>RCU</p>
+      <a href="https://www.rcu.gov.sa/en"><img src="RCU.png"></a>
 
     </div>
 
-    <div>
+    <div id="projrct3" data-aos="fade-left" data-aos-duration="1500">
       <a href="https://balad.com.sa/en/"><img src="JHD.png"></a>
       <p>JHD</p>
 
@@ -142,7 +160,15 @@
     AOS.init();
   </script>
 
+  <script>
+    function toggleMenu() {
+      document.getElementById("menu").classList.toggle("show");
+    }
 
+    function closeMenu() {
+      document.getElementById("menu").classList.remove("show");
+    }
+  </script>
 </body>
 
 </html>
