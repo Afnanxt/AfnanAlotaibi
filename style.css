@@ -71,7 +71,7 @@ hr {
 
 }
 
-.defintion {
+#defintion {
     margin-top: 5%;
     display: grid;
     grid-template-columns: 30% 5% auto;
@@ -92,7 +92,6 @@ hr {
 }
 
 #Projects {
-    margin-top: 10%;
     margin-bottom: 15%;
     text-align: center;
     display: inline-block;
@@ -208,9 +207,14 @@ img {
     display: none;
 }
 
-@media (min-width: 300px) and (max-width:600px) {
-    .defintion {
+.project-line {
+    margin-bottom: 3%;
+}
+
+@media (max-width:600px) {
+    #defintion {
         display: inline-block;
+        margin-bottom: 10%;
     }
 
     html,
@@ -268,7 +272,7 @@ img {
     }
 
     .project-line {
-        /* display: none; */
+        margin-bottom: 8%;
     }
 
     .project-title {
