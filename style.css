@@ -115,7 +115,6 @@ header nav a {
     color: white;
     font-family: Franklin Gothic Medium;
     font-size: 20px;
-    margin: 0 auto;
 
 
 }
@@ -440,5 +439,11 @@ img {
         margin: 0;
         padding: 0;
         overflow-x: hidden;
+    }
+
+    header nav a {
+        margin: 0 auto;
+
+
     }
 }
